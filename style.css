@@ -46,4 +46,7 @@ section{
     border-radius: 5px;
     padding: 10px;
     color: white;
+    touch-action: none;
+    user-select: none;
+    -webkit-user-select: none;
 }
